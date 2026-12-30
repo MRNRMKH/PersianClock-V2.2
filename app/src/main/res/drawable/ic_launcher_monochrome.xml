@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- نسخه‌ی تک‌رنگ برای «آیکون‌های تم‌دار» اندروید ۱۳+ : تقویم + ساعت -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M33,32h36a6,6 0 0 1 6,6v32a6,6 0 0 1 -6,6h-36a6,6 0 0 1 -6,-6v-32a6,6 0 0 1 6,-6z" android:strokeColor="#FF000000" android:strokeWidth="3.2" android:strokeLineJoin="round" />
+    <path android:pathData="M27,44h48M38,27v9M64,27v9" android:strokeColor="#FF000000" android:strokeWidth="3.2" android:strokeLineCap="round" />
+    <path android:pathData="M38,54m-2.6,0a2.6,2.6 0 1,1 5.2,0a2.6,2.6 0 1,1 -5.2,0zM49,54m-2.6,0a2.6,2.6 0 1,1 5.2,0a2.6,2.6 0 1,1 -5.2,0zM38,64m-2.6,0a2.6,2.6 0 1,1 5.2,0a2.6,2.6 0 1,1 -5.2,0zM49,64m-2.6,0a2.6,2.6 0 1,1 5.2,0a2.6,2.6 0 1,1 -5.2,0z" android:fillColor="#FF000000" />
+    <path android:pathData="M70,54a16,16 0 1,1 0,32a16,16 0 1,1 0,-32z M69.2,70.6L63.4,64.8L65.2,63L71,68.8z M70.8,70.6L78.4,63.2L80.2,65L72.6,72.4z" android:fillType="evenOdd" android:fillColor="#FF000000" />
+</vector>
