@@ -91,6 +91,7 @@ fun HomeScreen(store: SettingsStore, onCalendar: () -> Unit, onActivities: () ->
         ) {
             Spacer(Modifier.height(10.dp))
             HeroCard(now, jd, today, hijriOffset, ThemeState.config, LocalAppExtras.current.themeHero)
+            CleanKillNotice()
 
             CollapsibleCard("برنامه‌های امروز") {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {

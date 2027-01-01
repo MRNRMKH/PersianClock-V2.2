@@ -227,7 +227,7 @@ fun SettingsScreen(store: SettingsStore) {
             Section("پایداری و تشخیص خطا") { DiagnosticsControls() }
 
             Section("درباره برنامه") {
-                Text("روزنگار (Rooznegar) — نسخه ۲٫۲", style = MaterialTheme.typography.bodyLarge)
+                Text("روزنگار (Rooznegar) — نسخه ۲٫۳", style = MaterialTheme.typography.bodyLarge)
                 Text("سازنده: MRNRMKH", style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.primary)
                 Text(
                     "تقویم شمسی با مناسبت‌ها، رویداد و یادآور، نشان‌گذاری روزها، ثبت فعالیت روزانه، ویجت و اعلان تاریخ.",

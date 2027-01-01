@@ -87,6 +87,20 @@ object CrashLog {
         }
     }
 
+    /** زمان آخرین بسته شدن برنامه توسط «پاک‌سازی» سیستم (HyperOS/MIUI) در ۳ روز اخیر، یا null. */
+    fun lastCleanKill(ctx: Context): Long? {
+        if (Build.VERSION.SDK_INT < 30) return null
+        return try {
+            ctx.getSystemService(ActivityManager::class.java)
+                .getHistoricalProcessExitReasons(ctx.packageName, 0, 8)
+                .filter { (it.reason == 13 || it.reason == 11) && (it.description ?: "").contains("clean", ignoreCase = true) }
+                .maxOfOrNull { it.timestamp }
+                ?.takeIf { System.currentTimeMillis() - it < 3L * 24 * 3600 * 1000 }
+        } catch (e: Exception) {
+            null
+        }
+    }
+
     fun report(ctx: Context): String {
         val ver = try {
             ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName
